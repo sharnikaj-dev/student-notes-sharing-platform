@@ -1,0 +1,6 @@
+{
+  "name": "EduNotes AI",
+  "description": "Mobile-first student notes sharing platform with AI study guides, flashcards, quizzes, and a grounded tutor powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
